@@ -17,7 +17,7 @@ from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
 
-DEFAULT_API_BASE = "https://gw-ai-bot.online"
+DEFAULT_API_BASE = "https://yyj-ovo.cloud:7533"
 DEFAULT_PASSWORD_ENV = "WK_REPORT_PASSWORD"
 DEFAULT_TIMEOUT_SECONDS = 30.0
 

@@ -24,7 +24,7 @@ description: 用于从开发四部系统登录并导出指定自然周的团队�
 ```powershell
 $env:WK_REPORT_USERNAME = "your-username"
 $env:WK_REPORT_PASSWORD = "your-password"
-python scripts/fetch_team_report.py --api-base https://gw-ai-bot.online --week-date 2026-07-20 --ack-login-side-effects
+python scripts/fetch_team_report.py --api-base https://yyj-ovo.cloud:7533 --week-date 2026-07-20 --ack-login-side-effects
 ```
 
 6. 脚本完成后读取生成的 `*-weekly-meeting.md`。不要记录、回显或写入账号密码、`satoken`。

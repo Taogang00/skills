@@ -2,7 +2,7 @@
 
 ## 地址
 
-- 生产 API 基址：`https://gw-ai-bot.online`
+- 生产 API 基址：`https://yyj-ovo.cloud:7533`
 - 本地 API 基址：`http://localhost:8000`
 - 后端上下文路径：`/api/dev4`
 - 认证请求头：`satoken`
