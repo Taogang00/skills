@@ -2,7 +2,7 @@
 name: java-dev
 description: 按 Guanwei 公司约定编写、重构和审查 Java/Spring Boot 后端代码。当项目使用 guanwei-* Starter、com.guanwei 包名，或用户明确要求遵循 Guanwei 规范时使用；普通 Java 问答、教学、算法题及非 Guanwei 项目不应触发。
 metadata:
-  version: 1.0.6
+  version: 1.0.7
   author: TaoGang
 
 ---
@@ -35,3 +35,4 @@ metadata:
 - [日志规范](references/8.logging.md)
 - [代码审查检查清单](references/9.code-review-checklist.md)
 - [快速参考](references/10.quick-reference.md)
+- [使用 MyBatis-Plus 和 MyBatis-Plus-Join 强制规范 ](references/11.mybatis-plus-style.md)
